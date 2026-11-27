@@ -2,6 +2,39 @@
   label: Talks and posters of 2026
   talks:
 
+    - event: Reading Groupoid 2.0
+      category: lecture_series
+      event_url: https://readinggroupoid.org/
+      date: 17 November, 2026
+      title: Lecture VI
+      resources:
+
+        - label: Video
+          url: 'https://www.youtube.com/watch?v=AmDwGMOU7Zk&list=PLMPO6OPg7Zd0&index=6'
+          icon: video_logo.webp
+
+    - event: Reading Groupoid 2.0
+      category: lecture_series
+      event_url: https://readinggroupoid.org/
+      date: 10 November, 2026
+      title: Lecture V
+      resources:
+
+        - label: Video
+          url: 'https://www.youtube.com/watch?v=EWxRnLN3P5M&list=PLMPO6OPg7Zd0&index=5'
+          icon: video_logo.webp
+
+    - event: Reading Groupoid 2.0
+      category: lecture_series
+      event_url: https://readinggroupoid.org/
+      date: 20 October, 2026
+      title: Lecture II
+      resources:
+
+        - label: Video
+          url: 'https://www.youtube.com/watch?v=D67_hNPNtm8&list=PLMPO6OPg7Zd0&index=2&t=3977s'
+          icon: video_logo.webp
+
     - event: XXXIV International Fall Workshop on Geometry and Physics
       category: scientific_contribution
       contribution_type: contributed_conference_talk
