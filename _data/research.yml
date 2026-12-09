@@ -1,5 +1,11 @@
 preprints:
 
+  - citation: 'M. de León, M. D. Maceda, J. Gaset, R. Izquierdo-López, "Multivector field symmetries, conserved charges, and Noether''s theorem".'
+    key: 2612.13290
+    pdf: ../Documents/Papers/2612.13290v1.pdf
+    doi: https://arxiv.org/abs/2612.13290
+    doi_label: arXiv:2612.13290
+
   - citation: 'M. de León, R. Izquierdo-López, X. Rivas, N. Román-Roy, A. Villanova, "Extended Hamiltonian formalism for multicontact field theories"'
     key: 2611.22783
     pdf: ../Documents/Papers/2611.22783v1.pdf
