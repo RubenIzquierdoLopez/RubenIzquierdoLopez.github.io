@@ -2,6 +2,17 @@
   label: Talks and posters of 2026
   talks:
 
+    - event: Seminar at Great Bay University
+      category: scientific_contribution
+      contribution_type: seminar
+      date: 11 December, 2026
+      title: 'The geometry of brackets in classical field theories: Graded Dirac structures and the subalgebra of special Hamiltonian forms'
+      resources:
+
+        - label: Slides
+          url: ../Documents/Slides/2026/Great_Bay_University_2026.pdf
+          icon: pdf_icon.webp
+
     - event: Reading Groupoid 2.0
       category: lecture_series
       event_url: https://readinggroupoid.org/
