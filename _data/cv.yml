@@ -32,27 +32,27 @@ research_experience:
   - role: PhD Researcher
     institution: Instituto de Ciencias Matemáticas (ICMAT)
     period: 2024--present
-    detail: For developing by PhD in CSIC (Instituto de Ciencias Matemáticas) under the supervision of Manuel de León. We are currently researching `graded Dirac' and `graded Poisson' structures for the study of classical field theories.'
+    detail: Doctoral research at ICMAT (CSIC) under the supervision of Manuel de León. We are currently studying graded Dirac and graded Poisson structures and their applications to classical field theories.
   
-  - role: Severo Ochoa contract for Master students
+  - role: Severo Ochoa contract for Master's students
     institution: Instituto de Ciencias Matemáticas (ICMAT)
-    period: 2023-2024
-    detail: Contract for developing my master thesis under the supervision of Manuel de León. We developed the multisymplectic coisotropic reduction.
+    period: 2023--2024
+    detail: Contract to carry out my Master's thesis under the supervision of Manuel de León, in which we developed coisotropic reduction in multisymplectic geometry.
   
   - role: JAE Intro research grant
     institution: Instituto de Ciencias Matemáticas (ICMAT)
     period: 2023
-    detail: Introduction to research grant where I learned about the world of differential geometry and geometric mechanics.
+    detail: Research initiation grant, through which I was introduced to differential geometry and geometric mechanics.
 
 research_stays:
 
 other_scientific_meetings_attended:
 
-  - event: XVI International ICMAT Summer School on Geometry, Dynamics and Field theory
+  - event: XVI International ICMAT Summer School on Geometry, Dynamics and Field Theory
     institution: Instituto de Ciencias Matemáticas (ICMAT)
     period: June 2024
 
-  - event: XXV WinterMeeting on Geometry, Dynamics and Field Theory
+  - event: XXV Winter Meeting on Geometry, Dynamics and Field Theory
     institution: Universidad de Zaragoza
     period: January 2024
 
@@ -72,35 +72,35 @@ awards:
     year: 2025
     detail: Predoctoral fellowship supporting doctoral research.
 
-  - name: Bachelor's Degree Extraordinary Award 
+  - name: Bachelor's Degree Extraordinary Award
     organization: Universidad Complutense de Madrid
     year: 2024
-    detail: Award granted for the best curriculum in the degree of Mathematics. 
+    detail: Awarded for the best academic record in the Bachelor's Degree in Mathematics.
 
   - name: Severo Ochoa grant
     organization: Instituto de Ciencias Matemáticas (ICMAT)
-    year: 2023-2024
-    detail: Grant for Master students
+    year: 2023--2024
+    detail: Grant for Master's students.
 
-  - name: Excelence grant
+  - name: Excellence grant
     organization: Comunidad de Madrid
-    year: 2020-2021, 2021-2022, 2022-2023
-    detail: Merit-based scholarship for undergrad students
+    year: 2020--2021, 2021--2022, 2022--2023
+    detail: Merit-based scholarship for undergraduate students.
 
   - name: JAE Intro research grant
     organization: Consejo Superior de Investigaciones Científicas (CSIC)
     year: 2023
-    detail: Grant for introduction to research
+    detail: Research initiation grant.
 
 outreach_and_volunteering:
 
   - activity: Taller de Matemagia, Proyecto Encuentro (Torrejón de Ardoz)
-    period: 21-22 December 2026
+    period: 21--22 December 2026
     detail: Organized a math and magic workshop for students in vulnerable situations.
 
-  - activity: Noche Europea de los investigadores 2026
-    period: Sptember 2026
-    detail: Participated in "Noche Europea de los investigadores 2026", a science fair, presenting somecurious properties of puzzles, relating them to groups.
+  - activity: Noche Europea de los Investigadores 2026
+    period: September 2026
+    detail: Participated in "Noche Europea de los Investigadores 2026" (European Researchers' Night), a science fair, presenting some curious properties of puzzles and their connection to group theory.
   
   - activity: Volunteer, European Congress of Mathematics
     period: July 2024
@@ -108,17 +108,17 @@ outreach_and_volunteering:
 
   - activity: Volunteer in "Concurso de Primavera"
     period: April 2023
-    detail: Assisted with the organization of "Concurso de Primavera", a math competition for highschool students.
+    detail: Assisted with the organization of "Concurso de Primavera", a mathematics competition for high school students.
 
 academic_activities_organized:
 
   - activity: Co-organizer, Geometry, Mechanics and Control Seminar
     period: 2025--present
-    detail_tex: I co-organize the biweekly seminar of the research group in ICMAT.
+    detail_tex: Biweekly seminar of the Geometry, Mechanics and Control research group at ICMAT.
 
   - activity: Co-organizer, Reading Groupoid
     period: 2025--present
-    detail_tex: Academic-year reading group on Lie groupoids. The second academic year (2026--2027) is focused on Lie groupoids seen as differentiable stacks and Morita equivalence. For more information, see the official website \href{https://readinggroupoid.org/}{https://readinggroupoid.org/}. This is a joint initiative with ICMAT--UCM--UW.
+    detail_tex: Year-long reading group on Lie groupoids, a joint initiative of ICMAT, UCM and UW. The second edition (2026--2027) focuses on Lie groupoids as differentiable stacks and on Morita equivalence. More information at \href{https://readinggroupoid.org/}{https://readinggroupoid.org/}.
 
 referee_service:
 
