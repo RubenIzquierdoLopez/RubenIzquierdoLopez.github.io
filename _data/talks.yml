@@ -98,13 +98,26 @@
       category: scientific_contribution
       contribution_type: contributed_conference_talk
       event_url: https://physmath.pages.math.cnrs.fr/events/metz2026/
-      date: 22-25 June, 2026
+      date: 22-26 June, 2026
       title: On the theory of G-structures applied to multisymplectic manifolds
       resources:
 
         - label: Slides
           url: ../Documents/Slides/2026/OAK2.pdf
           icon: pdf_icon.webp
+
+    - event: Geometrical Mathematical Physics Research Group Seminar, CUNEF Universidad
+      category: scientific_contribution
+      contribution_type: seminar
+      date: 11 June, 2026
+      title: On the theory of G-structures applied to multisymplectic manifolds
+
+    - event: Manchester Geometry, Topology and Mathematical Physics Seminar
+      category: scientific_contribution
+      contribution_type: seminar
+      date: 30 March, 2026
+      title: 'The geometry of variational problems: An introduction to multisymplectic geometry'
+      note: Talk given at the blackboard.
 
     - event: XX International Young Researchers Workshop on Geometry, Dynamics and Field Theory
       category: scientific_contribution
@@ -188,7 +201,7 @@
       category: scientific_contribution
       contribution_type: invited_conference_talk
       event_url: https://www.uco.es/congresos/ifwgp2025/
-      date: 9-13 September, 2025
+      date: 9-12 September, 2025
       title: 'Graded Brackets in Classical Field Theory: Conservative and Dissipative'
       resources:
 
@@ -340,7 +353,7 @@
       category: scientific_contribution
       contribution_type: contributed_conference_talk
       event_url: https://www.icmat.es/congresos/2024/GFT/
-      date: 13-15 June, 2024
+      date: 12-15 June, 2024
       title: Coisotropic reduction in Multisymplectic Geometry
       resources:
 

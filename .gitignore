@@ -3,3 +3,7 @@ _site/
 .sass-cache/
 .bundle/
 vendor/bundle/
+
+# Private: supporting documents and the private CV with evidence (never publish)
+CV_documents/
+_cv/private/

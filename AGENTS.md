@@ -18,6 +18,10 @@ Do not duplicate entries in HTML. Add a data record and let the existing Liquid 
 
 Trip records may include an optional `image` field. Use a path such as `Images/conference-group.jpg`; the map will show it inside that trip's popup. Keep image files in `Images/`.
 
+## Private CV with supporting documents
+
+`CV_documents/` holds certificates and other private documents, and is git-ignored and excluded from Jekyll: never commit, copy or link it anywhere public. `CV_documents/evidence.yml` maps CV items to those documents; `_cv/build_private_cv.sh` builds `CV_documents/CV_with_supporting_documents.pdf` (the public CV plus links to an appendix of the documents). When a CV item is renamed, update its `key` in `evidence.yml`: the private build fails on entries that match nothing.
+
 ## Checks
 
 From the repository root:

@@ -1,6 +1,7 @@
 exclude:
   - Background/background.py
   - _cv
+  - CV_documents
 url: https://rubenizquierdolopez.xyz
 baseurl: ""
 markdown: kramdown
