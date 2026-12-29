@@ -145,7 +145,7 @@
     - event: "Gamma (Geometry and Applications: Modern Mathematical Approaches) Seminar"
       category: scientific_contribution
       contribution_type: seminar
-      event_url: https://www.fuw.edu.pl/KMMF/gamma/
+      event_url: https://www.gamma-seminar.com
       date: 06 March, 2026
       title: The graded Jacobi bracket in dissipative field theories
       resources:
@@ -185,6 +185,14 @@
 - year: 2025
   label: Talks of 2025
   talks:
+
+    - event: Seminario de doctorandos, UCM
+      category: scientific_contribution
+      contribution_type: seminar
+      event_url: https://blogs.mat.ucm.es/doctorandosmat/
+      date: 13 November, 2025
+      title: 'Los teoremas de Noether: Un puente entre simetrías y cantidades conservadas'
+      note: Talk given at the blackboard.
 
     - event: Reading Groupoid
       category: lecture_series
@@ -336,7 +344,7 @@
     - event: 'Gamma (Geometry and Applications: Modern Mathematical Approaches) Seminar'
       category: scientific_contribution
       contribution_type: seminar
-      event_url: https://www.fuw.edu.pl/KMMF/gamma/
+      event_url: https://www.gamma-seminar.com
       date: 26 June, 2024
       title: Coisotropic reduction in Multisymplectic Geometry
       resources:
